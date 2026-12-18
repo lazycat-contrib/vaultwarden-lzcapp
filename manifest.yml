@@ -31,8 +31,8 @@ services:
       - /lzcapp/var/data:/data/
 {{ if .U.enable_auto_backup }}
   vaultwarden-backup:
-    # czyt/rclone-backup:2.3.1
-    image: registry.lazycat.cloud/czyt/czyt/rclone-backup:16a192646136c3a5
+    # czyt/rclone-backup:2.3.2
+    image: registry.lazycat.cloud/czyt/dockers-x/rclone-backup:877a0be01e943289
     environment:
       - RCLONE_BACKUP_SITE_NAME="Vaultwarden+ Bakcup"
       - BACKUP_FOLDER_NAME=data
