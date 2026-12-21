@@ -25,8 +25,8 @@ application:
 services:
   vaultwarden:
     #  vaultwarden/server:1.36.0
-    # upstream: docker.io/vaultwarden/server:1.37.5
-    image: registry.lazycat.cloud/czyt/vaultwarden/server:73349694b456d795
+    # upstream: docker.io/vaultwarden/server:1.38.0
+    image: registry.lazycat.cloud/czyt/vaultwarden/server:a8905c0640b75445
     binds:
       - /lzcapp/var/data:/data/
 {{ if .U.enable_auto_backup }}
